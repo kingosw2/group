@@ -7,8 +7,25 @@
 </head>
 
 <body>
-    <h1>Welcome</h1>
-    <p>Home Page</p>
+    <main>
+        <h1>Welcome</h1>
+        <p>Home Page</p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p><span id="current-year"></span> Your Website. All rights reserved.</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a href="#privacy">Privacy</a>
+                <a href="#terms">Terms</a>
+                <a href="mailto:hello@example.com">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+    </script>
 </body>
 
 </html>
